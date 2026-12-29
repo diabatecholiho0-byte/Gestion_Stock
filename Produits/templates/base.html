@@ -1,0 +1,24 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="fr" >
+<head>
+  <meta charset="UTF-8">
+  <title>CodePen - Products Dashboard UI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+  <link rel="stylesheet" href="{% static "css/bootstrap.min.css" %}">
+<link rel="stylesheet" href="{% static "css/style.css" %}">
+</head>
+
+<body>
+  {% include "zonegauche.html" %}
+  {% include "navbare.html" %}
+  {% include "table.html" %}
+  {% include "produit.html" %}
+
+
+<!-- partial -->
+  <script  src="{% static "js/script.js" %}"></script>
+  <script src="{% static "js/bootstrap.min.js" %}"></script>
+</body>
+</html>
